@@ -1,5 +1,5 @@
 # Portafolio - 2026 
-## Julián Càmara
+## Julián Cámara
 
 ### Sobre el proyecto
 Portafolio Web donde presento mis proyectos y las tecnologías que uso.
