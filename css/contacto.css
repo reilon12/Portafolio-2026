@@ -1,0 +1,53 @@
+/* CONTACTO */
+.contacto {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.contacto > div > p {
+  margin-bottom: 24px;
+  font-size: 20px;
+}
+
+.contacto-botones {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contacto-btn {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 16px 24px;
+  border-radius: 14px;
+  border: 2px solid var(--secundario);
+  background: var(--secundario);
+}
+
+.contacto-btn:hover {
+  border-color: var(--color);
+}
+
+.contacto-btn i {
+  font-size: 44px;
+  color: var(--color);
+}
+
+.contacto-btn h3 {
+  font-size: 18px;
+}
+
+.contacto-btn p {
+  font-size: 13px;
+  color: var(--gris);
+}
+
+
+@media (max-width: 768px) {
+  .contacto {
+    grid-template-columns: 1fr;
+  }
+}

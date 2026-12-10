@@ -1,0 +1,16 @@
+/* ===== SOBRE MÍ ===== */
+#sobremi .contenido {
+  text-align: center;
+}
+
+#sobremi p {
+  margin-bottom: 16px;
+}
+
+.destacado {
+  margin-top: 32px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--color);
+}

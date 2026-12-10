@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Julián Cámara | Portfolio</title>
+
+  <!-- Fuentes -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Íconos -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/inicio.css">
+  <link rel="stylesheet" href="css/sobremi.css">
+  <link rel="stylesheet" href="css/proyectos.css">
+  <link rel="stylesheet" href="css/tecnologias.css">
+  <link rel="stylesheet" href="css/contacto.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <a href="#inicio" class="logo">JC</a>
+
+    <button class="boton-menu" id="boton-menu">
+      <i class="ti ti-menu-2"></i>
+    </button>
+
+    <nav id="menu">
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#sobremi">Sobre mí</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#tecnologias">Tecnologías</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <!-- INICIO -->
+  <section id="inicio" data-color="#60A5FA">
+    <div class="contenido">
+      <h1>¡Hola, soy Julián Cámara!</h1>
+      <p class="subtitulo">Técnico en Desarrollo de Software</p>
+      <a href="#sobremi" class="btn">Conóceme</a>
+    </div>
+
+    <div class="scroll">
+      <span>Scroll</span>
+      <div class="scroll-linea"></div>
+    </div>
+  </section>
+
+
+  <!-- SOBRE MÍ -->
+  <section id="sobremi" data-color="#4ADE80">
+    <div class="contenido">
+      <h2 class="titulo">Sobre mí</h2>
+
+      <p>Técnico Superior en Desarrollo de Software.</p>
+      <p>Me gusta aprender cosas nuevas y enfrentarme a nuevos retos.</p>
+      <p>Me encanta MySQL, Python y actualmente estoy aprendiendo mucho más de JavaScript.</p>
+      <p>De todas formas, siempre estoy buscando mejorar mis habilidades y aprender nuevas tecnologías.</p>
+      <p class="destacado">¡Disfruta de mi Portfolio!</p>
+    </div>
+  </section>
+
+
+  <!-- PROYECTOS -->
+  <section id="proyectos" data-color="#F87171">
+    <div class="contenido">
+      <h2 class="titulo">Proyectos</h2>
+
+      <div class="proyectos">
+        <a href="https://absolute-cinema-2-uruk.vercel.app" class="proyecto" target="_blank">
+          <h3>Absolute Cinema</h3>
+          <img src="img/absolute-cinema.png" alt="Absolute Cinema">
+          <p>Sistema web de cine, desarrollado con Antigravity. Hecho con el fin de aprender, en la materia Desarrollo de Sistemas Web.</p>
+        </a>
+
+        <a href="https://glosario-tecnico-ingles.vercel.app" class="proyecto" target="_blank">
+          <h3>Glosario Técnico de Inglés</h3>
+          <img src="img/glosario-ingles.png" alt="Glosario Técnico de Inglés">
+          <p>Glosario técnico realizado con lo que se aprendió en el año, mostrando las diferentes definiciones.</p>
+        </a>
+
+        <a href="https://app-i26-28-10-2qnq.vercel.app" class="proyecto" target="_blank">
+          <h3>App Instituto 26</h3>
+          <img src="img/app-instituto-26.png" alt="App Instituto 26">
+          <p>Aplicación web desarrollada en Google AI Studio. Cuenta con paneles para Alumno, Preceptor, Profesor, Auxiliar y Centro de Estudiantes.</p>
+        </a>
+
+        <!-- Todavía no tiene link -->
+        <div class="proyecto">
+          <h3>HD Servicios</h3>
+          <img src="img/hd-servicios.webp" alt="HD Servicios">
+          <p>Primera página en Diseño Web, utilizando HTML, CSS y JavaScript.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- TECNOLOGÍAS -->
+  <section id="tecnologias" data-color="#A78BFA">
+    <div class="contenido">
+      <h2 class="titulo">Tecnologías</h2>
+      <p>Lenguajes y herramientas que uso para programar, diseñar y gestionar datos.</p>
+
+      <div class="tecnologias">
+        <div class="tecnologia">
+          <i class="devicon-html5-plain"></i>
+          <span>HTML</span>
+        </div>
+        <div class="tecnologia">
+          <i class="devicon-css3-plain"></i>
+          <span>CSS</span>
+        </div>
+        <div class="tecnologia">
+          <i class="devicon-javascript-plain"></i>
+          <span>JavaScript</span>
+        </div>
+        <div class="tecnologia">
+          <i class="devicon-python-plain"></i>
+          <span>Python</span>
+        </div>
+        <div class="tecnologia">
+          <i class="devicon-mysql-plain"></i>
+          <span>MySQL</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- CONTACTO -->
+  <section id="contacto" data-color="#FACC15">
+    <div class="contenido contacto">
+      <div>
+        <h2 class="titulo">Contacto</h2>
+        <p>¿Tenés un proyecto en mente o querés ponerte en contacto conmigo?</p>
+        <p>Estoy abierto a nuevas oportunidades, proyectos y colaboraciones.</p>
+      </div>
+
+      <div class="contacto-botones">
+        <a href="mailto:julian.58@hotmail.es" class="contacto-btn">
+          <i class="ti ti-mail"></i>
+          <div>
+            <h3>Email</h3>
+            <p>julian.58@hotmail.es</p>
+          </div>
+        </a>
+
+        <a href="https://www.linkedin.com/in/julian-camara-32421033b/" class="contacto-btn" target="_blank">
+          <i class="ti ti-brand-linkedin"></i>
+          <div>
+            <h3>LinkedIn</h3>
+            <p>Mi perfil profesional</p>
+          </div>
+        </a>
+
+        <a href="https://github.com/reilon12" class="contacto-btn" target="_blank">
+          <i class="ti ti-brand-github"></i>
+          <div>
+            <h3>GitHub</h3>
+            <p>Mis proyectos y código</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-arriba">
+      <div class="footer-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#sobremi">Sobre mí</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#tecnologias">Tecnologías</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      <span class="logo-footer">JC</span>
+    </div>
+    <p class="copyright">© 2026 Julián Cámara. Todos los derechos reservados.</p>
+  </footer>
+
+
+  <!-- REDES FIJAS -->
+  <div class="redes" id="redes">
+    <a href="https://github.com/reilon12" target="_blank"><i class="ti ti-brand-github"></i></a>
+    <a href="https://www.linkedin.com/in/julian-camara-32421033b/" target="_blank"><i class="ti ti-brand-linkedin"></i></a>
+    <a href="mailto:julian.58@hotmail.es"><i class="ti ti-mail"></i></a>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

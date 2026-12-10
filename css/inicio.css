@@ -1,0 +1,52 @@
+/* INICIO */
+#inicio {
+  position: relative;
+  text-align: center;
+}
+
+#inicio h1 {
+  font-size: 56px;
+}
+
+.subtitulo {
+  margin-bottom: 24px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color);
+}
+
+
+.scroll {
+  position: absolute;
+  left: 22%;
+  bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.scroll-linea {
+  width: 2px;
+  height: 140px;
+  background: var(--color);
+}
+
+
+@media (max-width: 768px) {
+  #inicio h1,
+  .subtitulo {
+    font-size: 34px;
+  }
+
+  .scroll {
+    left: 50%;
+  }
+
+  .scroll-linea {
+    height: 60px;
+  }
+}

@@ -1,0 +1,276 @@
+/* COLORES */
+:root {
+  --fondo: #022058;
+  --secundario: #0C3787;
+  --texto: #E2E8F0;
+  --gris: #94A3B8;
+  --acento: #60A5FA;   
+}
+
+/* Color de cada sección */
+#inicio      { --color: #60A5FA; }
+#sobremi     { --color: #4ADE80; }
+#proyectos   { --color: #F87171; }
+#tecnologias { --color: #A78BFA; }
+#contacto    { --color: #FACC15; }
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 64px;
+}
+
+body {
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: "Inter", sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1, h2, h3 {
+  font-family: "Montserrat", sans-serif;
+}
+
+
+/* HEADER */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 64px;
+  padding: 0 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--secundario);
+  z-index: 10;
+}
+
+.logo {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--acento);
+}
+
+nav ul {
+  display: flex;
+  gap: 28px;
+  list-style: none;
+}
+
+nav a {
+  color: var(--acento);
+  font-weight: 500;
+  font-size: 15px;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+}
+
+nav a:hover,
+nav a.activo {
+  border-bottom-color: var(--acento);
+}
+
+.boton-menu {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--acento);
+  font-size: 28px;
+  cursor: pointer;
+}
+
+
+/* SECCIONES */
+section {
+  min-height: 100vh;
+  padding: 120px 40px 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.contenido {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.titulo {
+  display: inline-block;
+  margin-bottom: 40px;
+  padding-bottom: 6px;
+  font-size: 36px;
+  color: var(--color);
+  border-bottom: 2px solid var(--color);
+}
+
+
+
+.contenido {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s, transform 0.6s;
+}
+
+section.visible .contenido {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* BOTÓN */
+.btn {
+  display: inline-block;
+  padding: 10px 24px;
+  border-radius: 12px;
+  background: var(--color);
+  color: var(--fondo);
+  font-weight: 500;
+}
+
+.btn:hover {
+  filter: brightness(1.2);
+}
+
+
+/* REDES */
+.redes {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  display: flex;
+  gap: 8px;
+  z-index: 10;
+  transition: opacity 0.3s;
+}
+
+.redes a {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1.5px solid var(--texto);
+  border-radius: 10px;
+  background: var(--secundario);
+  font-size: 24px;
+  color: var(--acento);
+}
+
+.redes a:hover {
+  border-color: var(--acento);
+}
+
+.redes.oculto {
+  opacity: 0;
+  pointer-events: none;
+}
+
+
+/* FOOTER */
+footer {
+  background: var(--secundario);
+}
+
+.footer-arriba {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-links {
+  display: flex;
+  gap: 40px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+}
+
+.footer-links a:hover {
+  color: var(--acento);
+}
+
+.logo-footer {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 48px;
+}
+
+.copyright {
+  padding: 16px;
+  text-align: center;
+  font-size: 14px;
+  border-top: 1px solid var(--gris);
+}
+
+
+/* CELULAR */
+@media (max-width: 768px) {
+  header {
+    padding: 0 20px;
+  }
+
+  .boton-menu {
+    display: block;
+  }
+
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 64px;
+    left: 0;
+    width: 100%;
+    background: var(--secundario);
+  }
+
+  nav.abierto {
+    display: block;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  nav a {
+    display: block;
+    padding: 14px 20px;
+    border-bottom: none;
+  }
+
+  section {
+    padding: 100px 20px 60px;
+  }
+
+  .titulo {
+    font-size: 28px;
+  }
+
+  .footer-arriba {
+    flex-direction: column-reverse;
+    gap: 20px;
+  }
+
+  .footer-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+  }
+}
