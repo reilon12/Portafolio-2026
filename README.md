@@ -28,10 +28,12 @@ Cada sección tiene su propio color, y el menú cambia de color a medida que se 
 ## Estructura
 
 
+```
 ├── css/      → estilos (uno general y uno por sección)
 ├── img/      → capturas de los proyectos
 ├── js/       → script.js
 └── index.html
+```
 
 
 ## Contacto
